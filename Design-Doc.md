@@ -1,4 +1,4 @@
-The DEFense readiness CONdition (DEFCON) is an [alert state](https://en.wikipedia.org/wiki/Alert_state) used by the [https://en.wikipedia.org/wiki/United_States_Armed_Forces](United State Armed Forces). It is in some ways similar to the French national security alert system: [VigiPirate](https://en.wikipedia.org/wiki/Vigipirate).
+The DEFense readiness CONdition (DEFCON) is an [alert state](https://en.wikipedia.org/wiki/Alert_state) used by the [United State Armed Forces](https://en.wikipedia.org/wiki/United_States_Armed_Forces). It is in some ways similar to the French national security alert system: [VigiPirate](https://en.wikipedia.org/wiki/Vigipirate).
 
 # Background
 
