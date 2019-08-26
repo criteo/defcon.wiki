@@ -35,4 +35,12 @@ https://help.github.com/en/articles/creating-a-pull-request
 ## 7 push on pypi
 defcon in pipy is: __defcon-monitoring__
 
+```
+pip install -e .
+pip install twine
+pip install m2r (specifik to defcon)
+python setup.py sdist
+twine upload dist/defcon-monitoring-0.2.0.tar.gz --verbose
+```
+
 Made by @jbjouvin
